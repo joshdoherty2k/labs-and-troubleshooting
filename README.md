@@ -1,2 +1,2 @@
 # labs-and-troubleshooting
-A collection of 
+A collection of troubleshooting and configuration labs for study purposes 
