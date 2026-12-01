@@ -33,4 +33,4 @@ INC-001 | VLANs, Trunking, DHCP, OSPF | 15 minutes | Resolved |
 - Cisco Certified Network Associate (CCNA)
 - ISC2 Certified in Cybersecurity (CC)
 
-Currently studying towards CCNP Enterprise.
+Currently studying towards CCNP Enterprise and Security+
